@@ -1,0 +1,8 @@
+https://developers.google.com/static/apps-script/images/landing-page-hero.svg
+https://fonts.gstatic.com/s/i/productlogos/googleg/v6/16px.svg
+https://fonts.gstatic.com/s/i/productlogos/youtube/v9/192px.svg
+https://www.gstatic.com/devrel-devsite/prod/vb08cbdb02acf7f66ad9727ddfba9d81df8806422eb5dd63dba194c9c8c7997f7/developers/images/favicon-new.png
+https://www.gstatic.com/devrel-devsite/prod/vb08cbdb02acf7f66ad9727ddfba9d81df8806422eb5dd63dba194c9c8c7997f7/developers/images/lockup-google-for-developers.svg
+https://www.gstatic.com/devrel-devsite/prod/vb08cbdb02acf7f66ad9727ddfba9d81df8806422eb5dd63dba194c9c8c7997f7/developers/images/touchicon-180-new.png
+https://www.gstatic.com/images/branding/product/2x/google_cloud_64dp.png
+https://www.gstatic.com/images/icons/material/product/2x/youtube_64dp.png
