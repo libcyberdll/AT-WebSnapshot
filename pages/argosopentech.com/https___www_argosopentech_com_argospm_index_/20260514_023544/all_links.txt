@@ -1,0 +1,2 @@
+/static/main_site/js/argospm_index.js
+/static/main_site/js/lib/jquery.min.js

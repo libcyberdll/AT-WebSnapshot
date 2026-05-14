@@ -5,3 +5,4 @@
 - [https___script_google_com_ (20260512_225527)](pages/script.google.com/https___script_google_com_/20260512_225527/index.md) — 8 media files
 - [https___www_google_com_url_sa_t_source_web_rct_j_opi_89978449_url_https___archlinux_org_download__ve (20260513_225736)](pages/google.com/https___www_google_com_url_sa_t_source_web_rct_j_opi_89978449_url_https___archlinux_org_download__ve/20260513_225736/index.md) — 0 media files
 - [https___download_kiwix_org_zim_other_ (20260514_010629)](pages/download.kiwix.org/https___download_kiwix_org_zim_other_/20260514_010629/index.md) — 0 media files
+- [https___www_argosopentech_com_argospm_index_ (20260514_023544)](pages/argosopentech.com/https___www_argosopentech_com_argospm_index_/20260514_023544/index.md) — 0 media files
