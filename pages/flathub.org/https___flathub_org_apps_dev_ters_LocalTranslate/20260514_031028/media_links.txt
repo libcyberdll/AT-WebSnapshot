@@ -1,5 +1,0 @@
-https://dl.flathub.org/assets/_next/public/apple-touch-icon.png
-https://dl.flathub.org/assets/_next/public/favicon.png
-https://dl.flathub.org/assets/_next/public/favicon.svg
-https://dl.flathub.org/assets/_next/static/media/flathub-logo-mini.03b2n7o0hssyj.svg
-https://dl.flathub.org/assets/_next/static/media/flathub-logo-toolbar.11xpkfa3ozl17.svg
